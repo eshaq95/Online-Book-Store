@@ -29,8 +29,8 @@ To set up and run the project locally, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/eshaq95/Online-Book-Store-2.git
-   cd Online-Book-Store-2
+   git clone https://github.com/eshaq95/Online-Book-Store.git
+   cd Online-Book-Store
    ```
 
 2. **Install Dependencies**: 
